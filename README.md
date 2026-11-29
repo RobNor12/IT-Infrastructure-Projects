@@ -6,11 +6,11 @@ Hands-on systems administration and infrastructure projects focused on Windows S
 
 | Project Name | Focus Subject |
 | :--- | :--- |
-| IT Help Desk & Infrastructure Lab | Simulated help desk lab | 
 | Azure AD Hybrid Lab | Azure Hybrid lab connecting both linux and windows alongside a vm outside azures network | 
 | Active Directory Hybrid homelab | Active directory lab connecing both Linux and Windows | 
 | Credential Generator & Lifecycle Manager | Automated Credential Manager. |
-
+| IT Help Desk & Infrastructure Lab | Simulated help desk lab | 
+| Microsoft 365 Lab | Admin managment lab using Microsoft 365 |
 
 To access my projects, click on the folder with the related title
 
